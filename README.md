@@ -1,5 +1,9 @@
 # Solana 1H Momentum Rotation (paper)
 
+[![make.fun · u-bryanphan-solana-1h-bar-paper-1071b92d](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-1071b92d)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/plm34554a/solana-1h-momentum-rotation-dec21/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-1071b92d)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/plm34554a/solana-1h-momentum-rotation-dec21/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-1071b92d)
+
 A deterministic paper-trading bot for make.fun's `solana-bars-1h` template
 (`bars-replay/v1`, 1-hour bars, long-only, ranked by net PnL over a 72-hour
 forward window; a prize requires beating the equal-weight buy-and-hold
